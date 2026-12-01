@@ -1,0 +1,23 @@
+{
+  "pretrained_adam": {
+    "accuracy": 0.9046844502277164,
+    "precision_macro": 0.9052274752057999,
+    "recall_macro": 0.9032214019497045,
+    "precision_weighted": 0.9069541296673296,
+    "recall_weighted": 0.9046844502277164
+  },
+  "pretrained_adamw": {
+    "accuracy": 0.9040338321405335,
+    "precision_macro": 0.9045453817541538,
+    "recall_macro": 0.902538570288612,
+    "precision_weighted": 0.9062821694263576,
+    "recall_weighted": 0.9040338321405335
+  },
+  "scratch_adam": {
+    "accuracy": 0.0605074821080026,
+    "precision_macro": 0.04883680286180594,
+    "recall_macro": 0.05692824099585219,
+    "precision_weighted": 0.048483377174088085,
+    "recall_weighted": 0.0605074821080026
+  }
+}
